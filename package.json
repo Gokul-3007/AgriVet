@@ -8,6 +8,7 @@
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview"
+    "start": "node server.cjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.10",
